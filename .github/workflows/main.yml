@@ -166,9 +166,6 @@ jobs:
         run: |
           Write-Host "`n=== RDP ACCESS ==="
           Write-Host "Address: $env:TAILSCALE_IP"
-          Write-Host "Username: $env:RDP_USERNAME"
-          # This will print the password into the log. If you used GitHub Secrets it will typically be masked.
-          Write-Host "Password: $env:RDP_PASSWORD"
           Write-Host "==================`n"
 
           while ($true) {
